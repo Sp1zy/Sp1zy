@@ -41,7 +41,7 @@ Combining a background in precision assembly and CNC operations with formal IT a
 
 ### 📫 Connect with Me
 - **LinkedIn:** https://www.linkedin.com/in/christianstrahle/
-- **Email:** strahlechristian@gmail.com## Hi there 👋
+- **Email:** strahlechristian@gmail.com
 
 <!--
 **Sp1zy/Sp1zy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
